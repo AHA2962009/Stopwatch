@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chrono HUD — Stopwatch</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="ambient-orb orb-cyan" aria-hidden="true"></div>
+    <div class="ambient-orb orb-amber" aria-hidden="true"></div>
+
+    <main class="stopwatch-card">
+        <header class="hud-top">
+            <span class="status-pill">
+                <i class="status-dot" aria-hidden="true"></i>
+                CHRONO UNIT 01
+            </span>
+            <span class="mode-tag">10MS PRECISION</span>
+        </header>
+
+        <div class="chronometer-ring">
+            <div class="chrono-core">
+                <div class="parent" aria-label="Elapsed time">
+                    <div class="time-box">
+                        <span id="min">00</span>
+                        <small>MIN</small>
+                    </div>
+                    <span class="colon" aria-hidden="true">:</span>
+                    <div class="time-box">
+                        <span id="sec">00</span>
+                        <small>SEC</small>
+                    </div>
+                    <span class="colon" aria-hidden="true">:</span>
+                    <div class="time-box">
+                        <span id="msec">00</span>
+                        <small>MSEC</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="btnparent">
+            <button type="button" class="btn btn-start" onclick="startTimer(this)">START</button>
+            <button type="button" class="btn btn-stop" onclick="stopTimer()">STOP</button>
+            <button type="button" class="btn btn-reset" onclick="resetTimer()">RESET</button>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
